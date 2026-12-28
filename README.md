@@ -11,6 +11,3 @@ I'm a sophomore at Lake Forest College studying **Neuroscience and Data Science*
 
 Python (pandas, NumPy, scikit-learn, Matplotlib, seaborn) · R · Java · Jupyter
 
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/sarah-sitoula)
