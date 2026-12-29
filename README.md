@@ -1,6 +1,6 @@
 # Hi, I'm Sarah
 
-I'm a sophomore at Lake Forest College studying **Neuroscience and Data Science**. I like using data and machine learning to explore questions about the brain and human health.
+I'm a sophomore at Lake Forest College studying Neuroscience and Data Science. I enjoy and am interested in using data and machine learning to explore questions about the brain and human health.
 
 ## Projects
 
